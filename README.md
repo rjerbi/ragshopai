@@ -20,3 +20,6 @@ An AI-powered chatbot that helps users discover electronics products by combinin
 - **FAISS**: Vector database for efficient similarity search
 - **Hugging Face Transformers**: Embeddings and text generation models
 - **Pandas, NumPy, Matplotlib, Seaborn**: Data processing and visualization
+
+## Link to dataset :
+- https://www.kaggle.com/datasets/cynthiarempel/amazon-us-customer-reviews-dataset
